@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# IDEs & OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Data, weights, logs, and outputs
+data/
+Dataset/
+pretrained/
+checkpoints/
+results/
+*.pth
+*.pt
+*.ckpt
+*.log
+evalresults.txt
