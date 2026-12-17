@@ -23,7 +23,7 @@ DCRNet is an end-to-end hierarchical camouflaged object detection (COD) framewor
 
 ### Quantitative Results
 
-Evaluated under the standard single-scale RGB COD protocol (`416 x 416`, PVTv2-B4 backbone, final epoch-50 checkpoint, no post-processing):
+Evaluated under the standard single-scale RGB COD protocol (`416 x 416`, PVTv2-B4 backbone, final epoch-50 checkpoint):
 
 | Model | Backbone | Input | Params (M) | FLOPs (G) | CAMO ($S_\alpha$ / $F_\beta^\omega$ / $M$ / $E_\phi^m$) | COD10K ($S_\alpha$ / $F_\beta^\omega$ / $M$ / $E_\phi^m$) | NC4K ($S_\alpha$ / $F_\beta^\omega$ / $M$ / $E_\phi^m$) | CHAMELEON ($S_\alpha$ / $F_\beta^\omega$ / $M$ / $E_\phi^m$) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
