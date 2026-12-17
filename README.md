@@ -1,11 +1,6 @@
-# DCRNet: Difference-Guided Contour Peeling and Semantic Residual Fusion Network for Camouflaged Object Detection
+# DCRNet
 
-Official PyTorch implementation of **DCRNet** (*Difference-Guided Contour Peeling and Semantic Residual Fusion Network for Camouflaged Object Detection*).
-
-**Authors:** Zhonghua Li<sup>1,2</sup>, Wenlong Song<sup>1</sup>, Hengliang Zhu<sup>1,2*</sup>, Shiyuan Long<sup>1</sup>  
-<sup>1</sup> School of Computing and Data Science, Fujian University of Technology, Fuzhou 350118, China  
-<sup>2</sup> School of Artificial Intelligence and Transportation Engineering, Fujian University of Technology, Fuzhou 350118, China  
-<sup>*</sup> Corresponding author: `hengliang_zhu@fjut.edu.cn`
+Official PyTorch implementation of **DCRNet** for Camouflaged Object Detection (COD).
 
 ---
 
@@ -171,25 +166,10 @@ python profile_model.py --img_size 416
 
 ---
 
-## Citation
-
-If you find this repository helpful in your research, please consider citing:
-
-```bibtex
-@article{li2026dcrnet,
-  title   = {DCRNet: Difference-Guided Contour Peeling and Semantic Residual Fusion Network for Camouflaged Object Detection},
-  author  = {Li, Zhonghua and Song, Wenlong and Zhu, Hengliang and Long, Shiyuan},
-  journal = {Manuscript submitted for publication},
-  year    = {2026}
-}
-```
-
----
-
 ## Acknowledgements
 
 This codebase builds upon the open-source implementations of [PVT v2](https://github.com/whai362/PVT) and [PySODMetrics](https://github.com/lartpang/PySODMetrics). We thank the authors for making their work publicly available.
 
 ## Contact
 
-For questions regarding the paper or code, please open a GitHub Issue or contact `hengliang_zhu@fjut.edu.cn`.
+For questions regarding the code, please open a GitHub Issue.
